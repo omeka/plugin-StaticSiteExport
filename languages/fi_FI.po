@@ -1,0 +1,142 @@
+# Translation for the Activity Log plugin for Omeka.
+# Copyright (C) 2026 Digital Scholar
+# This file is distributed under the same license as the Omeka package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Matti Lassila <matti.lassila@gmail.com>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: StaticSiteExport\n"
+"Report-Msgid-Bugs-To: http://github.com/omeka/plugin-ActivityLog/issues\n"
+"POT-Creation-Date: 2012-01-09 21:49-0500\n"
+"PO-Revision-Date: 2026-04-20 18:20+0000\n"
+"Last-Translator: Matti Lassila <matti.lassila@gmail.com>, 2026\n"
+"Language-Team: Finnish (Finland) (https://app.transifex.com/omeka/teams/14184/fi_FI/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fi_FI\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: StaticSiteExportPlugin.php:87
+#, php-format
+msgid ""
+"The sites directory path \"%s\" is not an existing directory. Enter the "
+"absolute path to a directory on the server, for example /var/www/static-"
+"sites."
+msgstr ""
+
+#: StaticSiteExportPlugin.php:90
+#, php-format
+msgid "The sites directory \"%s\" is not writable by the web server."
+msgstr ""
+
+#: StaticSiteExportPlugin.php:99
+msgid "Static Site Export"
+msgstr "Sivustokopio"
+
+#: controllers/IndexController.php:40
+#, php-format
+msgid "Exporting the static site \"%s\"."
+msgstr "Tuotetaan staattista sivustokopiota \"%s\"."
+
+#: forms/StaticSite.php:8
+msgid "Base URL"
+msgstr "Juuriosoite"
+
+#: forms/StaticSite.php:9
+msgid ""
+"The absolute URL of your published site including the protocol, host, path, "
+"and a trailing slash. This is optional and can be set after export, prior to"
+" build, in hugo.json under baseURL."
+msgstr ""
+"Sivuston juuriosoite, sisältäen protokolla, domain, polku ja hakemisto-osat."
+" Valinnainen ja voidaan asettaa sivustokopion tuottamisen jälkeen, "
+"hugo.json-asetustiedoston  baseURL-asetuksella. "
+
+#: forms/StaticSite.php:12
+msgid "Theme"
+msgstr "Ulkoasu"
+
+#: forms/StaticSite.php:19
+msgid "Include private resources"
+msgstr "Sisällytä yksityiset aineistot"
+
+#: forms/StaticSite.php:20
+msgid ""
+"Check to include private resources in the export. The default behavior is to"
+" exclude private resources. This must be set prior to export."
+msgstr ""
+"Valitse sisällytetäänkö yksityiset aineistot staattiseen sivustokopioon. "
+"Oletuksena yksityiset aineistot eivät sisälly sivustokopioon. Valinta tulee "
+"tehdä ennen kopion tuottamista."
+
+#: models/Job/StaticSiteExport.php:172 models/Job/StaticSiteExport.php:292
+msgid "Browse items"
+msgstr "Selaa aineistoja"
+
+#: models/Job/StaticSiteExport.php:177 models/Job/StaticSiteExport.php:395
+msgid "Browse collections"
+msgstr "Selaa kokoelmia"
+
+#: models/Job/StaticSiteExport.php:182
+msgid "Browse tags"
+msgstr "Selaa avainsanoja"
+
+#: models/Job/StaticSiteExport.php:201
+msgid "Browse files"
+msgstr "Selaa tiedostoja"
+
+#: views/admin/index/browse.php:3
+msgid "Browse Static Sites"
+msgstr "Selaa sivustokopioita"
+
+#: views/admin/index/browse.php:10
+msgid "Top pagination"
+msgstr ""
+
+#: views/admin/index/browse.php:13 views/admin/index/browse.php:57
+msgid "Export a Site"
+msgstr "Tuota sivustokopio"
+
+#: views/admin/index/browse.php:21
+msgid "Status"
+msgstr "Tila"
+
+#: views/admin/index/browse.php:22
+msgid "Owner"
+msgstr "Omistaja"
+
+#: views/admin/index/browse.php:49
+msgid "Bottom pagination"
+msgstr ""
+
+#: views/admin/index/browse.php:53
+msgid "There are no static sites."
+msgstr "Ei sivustokopioita"
+
+#: views/admin/index/browse.php:56
+msgid "Get started by exporting your first static site."
+msgstr "Tuota ensimmäinen sivustokopio."
+
+#: views/admin/index/export.php:3
+msgid "Export a Static Site"
+msgstr "Tuota sivustokopio"
+
+#: views/admin/index/export.php:17
+msgid "Export Static Site"
+msgstr "Tuota sivustokopio"
+
+#: views/admin/static-site-export-config-form.php:3
+msgid "Sites directory path"
+msgstr "Sivustokopioiden hakemistopolku"
+
+#: views/admin/static-site-export-config-form.php:6
+msgid ""
+"Enter the absolute path to the directory on the server where your static "
+"sites will be saved, for example /var/www/static-sites. The directory must "
+"already exist and be writable by the web server."
+msgstr ""

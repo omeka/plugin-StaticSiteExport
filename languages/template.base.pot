@@ -1,4 +1,4 @@
-# Translation for the Activity Log plugin for Omeka.
+# Translation for the Static Site Export plugin for Omeka.
 # Copyright (C) 2026 Digital Scholar
 # This file is distributed under the same license as the Omeka package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
@@ -7,7 +7,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: StaticSiteExport\n"
-"Report-Msgid-Bugs-To: http://github.com/omeka/plugin-ActivityLog/issues\n"
+"Report-Msgid-Bugs-To: https://github.com/omeka/plugin-StaticSiteExport/issues\n"
 "POT-Creation-Date: 2012-01-09 21:49-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"

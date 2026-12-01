@@ -1,0 +1,142 @@
+# Translation for the Activity Log plugin for Omeka.
+# Copyright (C) 2026 Digital Scholar
+# This file is distributed under the same license as the Omeka package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Kamil Comlekci <kcomlekci@tedankara.k12.tr>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: StaticSiteExport\n"
+"Report-Msgid-Bugs-To: http://github.com/omeka/plugin-ActivityLog/issues\n"
+"POT-Creation-Date: 2012-01-09 21:49-0500\n"
+"PO-Revision-Date: 2026-04-20 18:20+0000\n"
+"Last-Translator: Kamil Comlekci <kcomlekci@tedankara.k12.tr>, 2026\n"
+"Language-Team: Turkish (Turkey) (https://app.transifex.com/omeka/teams/14184/tr_TR/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: tr_TR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: StaticSiteExportPlugin.php:87
+#, php-format
+msgid ""
+"The sites directory path \"%s\" is not an existing directory. Enter the "
+"absolute path to a directory on the server, for example /var/www/static-"
+"sites."
+msgstr ""
+
+#: StaticSiteExportPlugin.php:90
+#, php-format
+msgid "The sites directory \"%s\" is not writable by the web server."
+msgstr ""
+
+#: StaticSiteExportPlugin.php:99
+msgid "Static Site Export"
+msgstr "Statik Site İhracı"
+
+#: controllers/IndexController.php:40
+#, php-format
+msgid "Exporting the static site \"%s\"."
+msgstr "Statik siteyi dışa aktarma \"%s\"."
+
+#: forms/StaticSite.php:8
+msgid "Base URL"
+msgstr "Temel URL"
+
+#: forms/StaticSite.php:9
+msgid ""
+"The absolute URL of your published site including the protocol, host, path, "
+"and a trailing slash. This is optional and can be set after export, prior to"
+" build, in hugo.json under baseURL."
+msgstr ""
+"Yayınlanan sitenizin protokolü, ana bilgisayarı, yolu ve sondaki eğik "
+"çizgiyi içeren mutlak URL'si. Bu isteğe bağlıdır ve dışa aktardıktan sonra, "
+"derlemeden önce hugo.json dosyasındaki baseURL bölümünde ayarlanabilir."
+
+#: forms/StaticSite.php:12
+msgid "Theme"
+msgstr "Tema"
+
+#: forms/StaticSite.php:19
+msgid "Include private resources"
+msgstr "Özel kaynakları dahil edin"
+
+#: forms/StaticSite.php:20
+msgid ""
+"Check to include private resources in the export. The default behavior is to"
+" exclude private resources. This must be set prior to export."
+msgstr ""
+"Dışa aktarma işlemine özel kaynakların dahil edilip edilmeyeceğini kontrol "
+"edin. Varsayılan davranış, özel kaynakları hariç tutmaktır. Bu ayar, dışa "
+"aktarma işleminden önce yapılmalıdır."
+
+#: models/Job/StaticSiteExport.php:172 models/Job/StaticSiteExport.php:292
+msgid "Browse items"
+msgstr "Materyallere göz at"
+
+#: models/Job/StaticSiteExport.php:177 models/Job/StaticSiteExport.php:395
+msgid "Browse collections"
+msgstr "Koleksiyonlara gözat"
+
+#: models/Job/StaticSiteExport.php:182
+msgid "Browse tags"
+msgstr "Etiketlere göz at"
+
+#: models/Job/StaticSiteExport.php:201
+msgid "Browse files"
+msgstr "Dosyalara göz at"
+
+#: views/admin/index/browse.php:3
+msgid "Browse Static Sites"
+msgstr "Statik Sitelere Göz At"
+
+#: views/admin/index/browse.php:10
+msgid "Top pagination"
+msgstr ""
+
+#: views/admin/index/browse.php:13 views/admin/index/browse.php:57
+msgid "Export a Site"
+msgstr "Bir siteyi dışa aktar"
+
+#: views/admin/index/browse.php:21
+msgid "Status"
+msgstr "Durum"
+
+#: views/admin/index/browse.php:22
+msgid "Owner"
+msgstr "Mal sahibi"
+
+#: views/admin/index/browse.php:49
+msgid "Bottom pagination"
+msgstr ""
+
+#: views/admin/index/browse.php:53
+msgid "There are no static sites."
+msgstr "Statik site bulunmamaktadır."
+
+#: views/admin/index/browse.php:56
+msgid "Get started by exporting your first static site."
+msgstr "İlk statik sitenizi dışa aktararak işe başlayın."
+
+#: views/admin/index/export.php:3
+msgid "Export a Static Site"
+msgstr "Bir siteyi dışa aktar"
+
+#: views/admin/index/export.php:17
+msgid "Export Static Site"
+msgstr "Statik siteyi dışa aktar"
+
+#: views/admin/static-site-export-config-form.php:3
+msgid "Sites directory path"
+msgstr "Siteler dizin yolu"
+
+#: views/admin/static-site-export-config-form.php:6
+msgid ""
+"Enter the absolute path to the directory on the server where your static "
+"sites will be saved, for example /var/www/static-sites. The directory must "
+"already exist and be writable by the web server."
+msgstr ""

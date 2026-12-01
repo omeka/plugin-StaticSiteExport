@@ -1,0 +1,142 @@
+# Translation for the Activity Log plugin for Omeka.
+# Copyright (C) 2026 Digital Scholar
+# This file is distributed under the same license as the Omeka package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: StaticSiteExport\n"
+"Report-Msgid-Bugs-To: http://github.com/omeka/plugin-ActivityLog/issues\n"
+"POT-Creation-Date: 2012-01-09 21:49-0500\n"
+"PO-Revision-Date: 2026-04-20 18:20+0000\n"
+"Last-Translator: Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2026\n"
+"Language-Team: Catalan (Spain) (https://app.transifex.com/omeka/teams/14184/ca_ES/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ca_ES\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: StaticSiteExportPlugin.php:87
+#, php-format
+msgid ""
+"The sites directory path \"%s\" is not an existing directory. Enter the "
+"absolute path to a directory on the server, for example /var/www/static-"
+"sites."
+msgstr ""
+
+#: StaticSiteExportPlugin.php:90
+#, php-format
+msgid "The sites directory \"%s\" is not writable by the web server."
+msgstr ""
+
+#: StaticSiteExportPlugin.php:99
+msgid "Static Site Export"
+msgstr "Exportació del lloc estàtic"
+
+#: controllers/IndexController.php:40
+#, php-format
+msgid "Exporting the static site \"%s\"."
+msgstr "S'està exportant el lloc estàtic. \"%s\"."
+
+#: forms/StaticSite.php:8
+msgid "Base URL"
+msgstr "URL base"
+
+#: forms/StaticSite.php:9
+msgid ""
+"The absolute URL of your published site including the protocol, host, path, "
+"and a trailing slash. This is optional and can be set after export, prior to"
+" build, in hugo.json under baseURL."
+msgstr ""
+"L'URL absolut del lloc publicat, incloent-hi el protocol, l'amfitrió, la "
+"ruta i una barra final. És opcional i es pot establir després de "
+"l'exportació, abans de la construcció, a hugo.json, dins de baseURL."
+
+#: forms/StaticSite.php:12
+msgid "Theme"
+msgstr "Plantilla"
+
+#: forms/StaticSite.php:19
+msgid "Include private resources"
+msgstr "Inclou recursos privats"
+
+#: forms/StaticSite.php:20
+msgid ""
+"Check to include private resources in the export. The default behavior is to"
+" exclude private resources. This must be set prior to export."
+msgstr ""
+"Marqueu aquesta opció per incloure els recursos privats a l'exportació. El "
+"comportament predeterminat és excloure els recursos privats. Aquesta opció "
+"s'ha d'establir abans de l'exportació."
+
+#: models/Job/StaticSiteExport.php:172 models/Job/StaticSiteExport.php:292
+msgid "Browse items"
+msgstr "Ítems"
+
+#: models/Job/StaticSiteExport.php:177 models/Job/StaticSiteExport.php:395
+msgid "Browse collections"
+msgstr "Col·leccions"
+
+#: models/Job/StaticSiteExport.php:182
+msgid "Browse tags"
+msgstr "Etiquetes"
+
+#: models/Job/StaticSiteExport.php:201
+msgid "Browse files"
+msgstr "Fitxers"
+
+#: views/admin/index/browse.php:3
+msgid "Browse Static Sites"
+msgstr "Llocs estàtics"
+
+#: views/admin/index/browse.php:10
+msgid "Top pagination"
+msgstr ""
+
+#: views/admin/index/browse.php:13 views/admin/index/browse.php:57
+msgid "Export a Site"
+msgstr "Exporta un lloc"
+
+#: views/admin/index/browse.php:21
+msgid "Status"
+msgstr "Estat"
+
+#: views/admin/index/browse.php:22
+msgid "Owner"
+msgstr "Propietari"
+
+#: views/admin/index/browse.php:49
+msgid "Bottom pagination"
+msgstr ""
+
+#: views/admin/index/browse.php:53
+msgid "There are no static sites."
+msgstr "No hi ha llocs estàtics"
+
+#: views/admin/index/browse.php:56
+msgid "Get started by exporting your first static site."
+msgstr "Comenceu exportant el vostre primer lloc estàtic."
+
+#: views/admin/index/export.php:3
+msgid "Export a Static Site"
+msgstr "Exporta un lloc estàtic"
+
+#: views/admin/index/export.php:17
+msgid "Export Static Site"
+msgstr "Exportació del lloc estàtic"
+
+#: views/admin/static-site-export-config-form.php:3
+msgid "Sites directory path"
+msgstr "Ruta al directori dels llocs"
+
+#: views/admin/static-site-export-config-form.php:6
+msgid ""
+"Enter the absolute path to the directory on the server where your static "
+"sites will be saved, for example /var/www/static-sites. The directory must "
+"already exist and be writable by the web server."
+msgstr ""

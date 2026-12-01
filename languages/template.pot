@@ -1,4 +1,4 @@
-# Translation for the Activity Log plugin for Omeka.
+# Translation for the Static Site Export plugin for Omeka.
 # Copyright (C) 2026 Digital Scholar
 # This file is distributed under the same license as the Omeka package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
@@ -7,7 +7,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: StaticSiteExport\n"
-"Report-Msgid-Bugs-To: http://github.com/omeka/plugin-ActivityLog/issues\n"
+"Report-Msgid-Bugs-To: https://github.com/omeka/plugin-StaticSiteExport/"
+"issues\n"
 "POT-Creation-Date: 2012-01-09 21:49-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
@@ -17,7 +18,20 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: StaticSiteExportPlugin.php:93
+#: StaticSiteExportPlugin.php:87
+#, php-format
+msgid ""
+"The sites directory path \"%s\" is not an existing directory. Enter the "
+"absolute path to a directory on the server, for example /var/www/static-"
+"sites."
+msgstr ""
+
+#: StaticSiteExportPlugin.php:90
+#, php-format
+msgid "The sites directory \"%s\" is not writable by the web server."
+msgstr ""
+
+#: StaticSiteExportPlugin.php:99
 msgid "Static Site Export"
 msgstr ""
 
@@ -71,6 +85,10 @@ msgstr ""
 msgid "Browse Static Sites"
 msgstr ""
 
+#: views/admin/index/browse.php:10
+msgid "Top pagination"
+msgstr ""
+
 #: views/admin/index/browse.php:13 views/admin/index/browse.php:57
 msgid "Export a Site"
 msgstr ""
@@ -81,6 +99,10 @@ msgstr ""
 
 #: views/admin/index/browse.php:22
 msgid "Owner"
+msgstr ""
+
+#: views/admin/index/browse.php:49
+msgid "Bottom pagination"
 msgstr ""
 
 #: views/admin/index/browse.php:53
@@ -105,6 +127,7 @@ msgstr ""
 
 #: views/admin/static-site-export-config-form.php:6
 msgid ""
-"Enter the path to the directory where your static sites will be saved. The "
-"path must exist and be writable by the web server."
+"Enter the absolute path to the directory on the server where your static "
+"sites will be saved, for example /var/www/static-sites. The directory must "
+"already exist and be writable by the web server."
 msgstr ""
