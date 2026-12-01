@@ -77,11 +77,17 @@ class StaticSiteExportPlugin extends Omeka_Plugin_AbstractPlugin
 
     public function hookConfig()
     {
+        $input = trim($_POST['sites_directory_path']);
         // Enforce an absolute path to avoid potential relative path mismatches
         // between admin and job contexts.
-        $path = realpath($_POST['sites_directory_path']);
-        if (!self::sitesDirectoryPathIsValid($path)) {
-            throw new Omeka_Plugin_Installer_Exception('Invalid sites directory path');
+        $path = realpath($input);
+        // Throw validation exceptions so the config form shows the error
+        // instead of an error page.
+        if (false === $path || !is_dir($path)) {
+            throw new Omeka_Validate_Exception(__('The sites directory path "%s" is not an existing directory. Enter the absolute path to a directory on the server, for example /var/www/static-sites.', $input));
+        }
+        if (!is_writable($path)) {
+            throw new Omeka_Validate_Exception(__('The sites directory "%s" is not writable by the web server.', $path));
         }
 
         set_option('static_site_export_sites_directory_path', $path);

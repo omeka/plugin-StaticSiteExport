@@ -10,8 +10,9 @@ and build a static site, the following applies to you.
 ### Configuring the plugin
 
 After installing this plugin, you will need to add a "Sites directory path" in the
-plugin configuration page. This is the path to the directory where your static sites
-will be saved on your server. The path must exist and be writable by the web server.
+plugin configuration page. This is the absolute path to the directory where your static
+sites will be saved on your server, for example `/var/www/static-sites`. The directory
+must already exist and be writable by the web server.
 
 ### Exporting a static site
 
